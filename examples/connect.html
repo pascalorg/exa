@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Connect a source · EXA</title>
+    <link rel="stylesheet" href="/connect.css" />
+    <script src="/connect.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <strong
+        ><svg
+          viewBox="0 0 32 32"
+          width="28"
+          height="28"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="3.4"
+          aria-hidden="true"
+        >
+          <path d="M14 5H5v22h22v-9M16 5h11v11M27 5 13 19" /></svg
+        >EXA</strong
+      ><span>Local workspace</span>
+    </header>
+    <main>
+      <nav aria-label="Export progress">
+        <ol>
+          <li>Source</li>
+          <li>Access</li>
+          <li>Review</li>
+        </ol>
+      </nav>
+      <div id="error" role="alert" hidden></div>
+      <div id="content" aria-live="polite"></div>
+      <footer>
+        Read-only source access. Clear the session to discard its local data.
+        Sessions expire after 30 minutes.
+      </footer>
+    </main>
+  </body>
+</html>

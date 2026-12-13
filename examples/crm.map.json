@@ -1,0 +1,7 @@
+{
+  "Contact ID": "externalId",
+  "Full name": "name",
+  "Email": "email",
+  "Reports to": "managerExternalId",
+  "Note": "note"
+}

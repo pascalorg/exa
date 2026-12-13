@@ -1,0 +1,35 @@
+{
+  "results": [
+    {
+      "id": "10001",
+      "properties": {
+        "firstname": "Noémie",
+        "lastname": "Rivera",
+        "email": "noemie@example.test",
+        "custom_tier": "partner"
+      },
+      "associations": {
+        "companies": {
+          "results": [
+            { "id": "501", "type": "contact_to_company" },
+            { "id": "502", "type": "contact_to_company_unlabeled" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "10002",
+      "properties": {
+        "firstname": "Jules",
+        "lastname": "Kim",
+        "email": "jules@example.test",
+        "custom_tier": "standard"
+      },
+      "associations": {
+        "companies": {
+          "results": [{ "id": "501", "type": "contact_to_company" }]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "name": "stripe-charges",
+  "items": "",
+  "fields": {
+    "id": {
+      "from": "/id",
+      "as": "id"
+    },
+    "amount": {
+      "from": "/amount",
+      "as": "fromMinor",
+      "currency": "/currency"
+    },
+    "captured": {
+      "from": "/amount_captured",
+      "as": "fromMinor",
+      "currency": "/currency"
+    },
+    "refunded": {
+      "from": "/amount_refunded",
+      "as": "fromMinor",
+      "currency": "/currency"
+    },
+    "currency": {
+      "from": "/currency",
+      "as": "currency"
+    },
+    "status": {
+      "from": "/status",
+      "as": "text"
+    },
+    "createdAt": {
+      "from": "/created",
+      "as": "epochSeconds"
+    },
+    "live": {
+      "from": "/livemode",
+      "as": "boolean"
+    }
+  }
+}

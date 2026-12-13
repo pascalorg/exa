@@ -1,0 +1,26 @@
+name: Reproducible bug
+description: Report a problem with an export, setup, conversion or import preview.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Use invented examples only. Report security issues privately through the repository’s Security tab.
+  - type: input
+    id: version
+    attributes:
+      label: EXA version, operating system and host
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps and smallest synthetic input
+      description: Omit access tokens, account data, private URLs and logs.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual results
+    validations:
+      required: true

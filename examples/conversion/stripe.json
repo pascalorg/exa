@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ch_demo_jpy",
+    "object": "charge",
+    "amount": 1299,
+    "amount_captured": 1299,
+    "amount_refunded": 0,
+    "balance_transaction": "txn_demo_jpy",
+    "captured": true,
+    "created": 1769903999,
+    "currency": "jpy",
+    "description": "Annual membership",
+    "livemode": false,
+    "metadata": { "order_id": "demo-002" },
+    "paid": true,
+    "payment_intent": "pi_demo_jpy",
+    "refunded": false,
+    "status": "succeeded"
+  },
+  {
+    "id": "ch_demo_usd",
+    "object": "charge",
+    "amount": 1299,
+    "amount_captured": 1299,
+    "amount_refunded": 300,
+    "balance_transaction": "txn_demo_usd",
+    "captured": true,
+    "created": 1769780710,
+    "currency": "usd",
+    "description": "Partially refunded membership",
+    "livemode": false,
+    "metadata": { "order_id": "demo-001" },
+    "paid": true,
+    "payment_intent": "pi_demo_usd",
+    "refunded": false,
+    "status": "succeeded"
+  }
+]

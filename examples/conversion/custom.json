@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "name": "crm-with-tier",
+  "items": "/results",
+  "fields": {
+    "id": { "from": "/id", "as": "id" },
+    "contact": { "from": "/properties", "as": "json" },
+    "tier": { "from": "/properties/custom_tier", "as": "text" },
+    "links": { "from": "/associations", "as": "json", "optional": true }
+  }
+}

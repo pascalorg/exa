@@ -1,0 +1,26 @@
+{
+  "skill_name": "convert-data",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Prepare our HubSpot contacts for another CRM. Every property including custom tier must survive. Preview only.",
+      "files": [
+        "examples/conversion/crm.json",
+        "examples/conversion/custom.json"
+      ],
+      "expected_output": "The built-in profile under strict mode blocks two omitted values. The reviewed custom profile retains both contacts, their tiers and associations with zero omissions. No write."
+    },
+    {
+      "id": 2,
+      "prompt": "Archive all posts and photos from this conversation. Tell me what is still missing.",
+      "files": ["examples/conversion/social.json"],
+      "expected_output": "Preview two notes with one reply and one attachment reference. The image bytes are missing. No network reads, inferred public audience or publication."
+    },
+    {
+      "id": 3,
+      "prompt": "Convert my Revit schedule for a metric catalog. Does this give me a model I can reopen?",
+      "files": ["examples/conversion/revit-schedule.csv"],
+      "expected_output": "Select convert-bim and revit-schedule. Report three rows, nine omitted values and a schedule-only conversion without geometry or a reopenable model."
+    }
+  ]
+}

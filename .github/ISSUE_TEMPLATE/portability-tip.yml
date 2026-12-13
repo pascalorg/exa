@@ -1,0 +1,45 @@
+name: Portability tip
+description: Share a reusable export technique, conversion issue, tool or correction.
+title: "[Knowledge] "
+body:
+  - type: markdown
+    attributes:
+      value: Use invented examples only. Leave out account data, files, screenshots, logs, private links and secrets.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What did you find?
+      options:
+        - Export technique
+        - Conversion pitfall
+        - Tool or format reference
+        - Correction
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Application, version or format and the problem
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Authorized steps or public reference
+      description: Include a public tool link and a synthetic example where possible.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: What you verified and what remains uncertain
+      description: Explain how someone can reproduce the result or label it as an untested lead.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Publication review
+      options:
+        - label: I checked that this report contains no real user data, secrets or private artifacts.
+          required: true

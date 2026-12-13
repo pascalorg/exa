@@ -1,0 +1,35 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "OrderedCollection",
+  "totalItems": 2,
+  "orderedItems": [
+    {
+      "id": "https://social.example/activities/2",
+      "type": "Create",
+      "actor": "https://social.example/u/ana",
+      "object": {
+        "type": "Note",
+        "id": "https://social.example/notes/9007199254740995",
+        "published": "2026-01-03T00:05:00+01:00",
+        "content": "<p>Reply with a photo</p>",
+        "inReplyTo": "https://social.example/notes/9007199254740994",
+        "to": ["https://social.example/u/bo"],
+        "attachment": [
+          { "type": "Image", "url": "https://media.example/pier.jpg" }
+        ]
+      }
+    },
+    {
+      "id": "https://social.example/activities/1",
+      "type": "Create",
+      "actor": "https://social.example/u/ana",
+      "object": {
+        "type": "Note",
+        "id": "https://social.example/notes/9007199254740994",
+        "published": "2026-01-02T23:00:00Z",
+        "to": ["https://social.example/u/bo"],
+        "content": "<p>Meet me at the pier?</p>"
+      }
+    }
+  ]
+}

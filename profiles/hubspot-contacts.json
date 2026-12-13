@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "name": "hubspot-contacts",
+  "items": "/results",
+  "fields": {
+    "id": {
+      "from": "/id",
+      "as": "id"
+    },
+    "firstName": {
+      "from": "/properties/firstname",
+      "as": "text",
+      "optional": true
+    },
+    "lastName": {
+      "from": "/properties/lastname",
+      "as": "text",
+      "optional": true
+    },
+    "email": {
+      "from": "/properties/email",
+      "as": "text",
+      "optional": true
+    },
+    "associations": {
+      "from": "/associations",
+      "as": "json",
+      "optional": true
+    }
+  }
+}

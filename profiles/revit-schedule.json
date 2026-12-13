@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "name": "revit-schedule",
+  "items": "",
+  "fields": {
+    "id": {
+      "from": "/ElementKey",
+      "as": "id"
+    },
+    "type": {
+      "from": "/Type",
+      "as": "text"
+    },
+    "level": {
+      "from": "/Level",
+      "as": "text"
+    },
+    "lengthMetres": {
+      "from": "/Length_ft",
+      "as": "feetToMetres"
+    }
+  }
+}

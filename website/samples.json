@@ -1,0 +1,443 @@
+{
+  "hubspot-contacts": {
+    "fingerprint": "14e1fe68df58eb1d99d52e4e60e5b00d4adf73dc00a2c9e42a9e0e772ee37259",
+    "summary": {
+      "profile": "hubspot-contacts",
+      "records": 2,
+      "validRows": 2,
+      "expected": 2,
+      "omittedValues": 2,
+      "issues": {},
+      "blocked": false,
+      "output": "json",
+      "warnings": [
+        "original-only-fields"
+      ]
+    },
+    "example": [
+      {
+        "associations": {
+          "companies": {
+            "results": [
+              {
+                "id": "501",
+                "type": "contact_to_company"
+              },
+              {
+                "id": "502",
+                "type": "contact_to_company_unlabeled"
+              }
+            ]
+          }
+        },
+        "email": "noemie@example.test",
+        "firstName": "Noémie",
+        "id": "10001",
+        "lastName": "Rivera"
+      },
+      {
+        "associations": {
+          "companies": {
+            "results": [
+              {
+                "id": "501",
+                "type": "contact_to_company"
+              }
+            ]
+          }
+        },
+        "email": "jules@example.test",
+        "firstName": "Jules",
+        "id": "10002",
+        "lastName": "Kim"
+      }
+    ],
+    "omitted": {
+      "item/properties/custom_tier": 2
+    }
+  },
+  "bank-statement": {
+    "fingerprint": "78529ee53cbe12427649fe92c38ef38d3487c9fbaaa26b7c02566e256f5203a7",
+    "summary": {
+      "profile": "bank-statement",
+      "records": 4,
+      "validRows": 4,
+      "expected": 4,
+      "omittedValues": 0,
+      "issues": {},
+      "blocked": false,
+      "output": "json",
+      "warnings": []
+    },
+    "example": [
+      {
+        "amountMinor": "100000",
+        "currency": "USD",
+        "description": "Opening transfer",
+        "id": "00001",
+        "posted": "2026-01-01"
+      },
+      {
+        "amountMinor": "-1234",
+        "currency": "USD",
+        "description": "Café, North Pier",
+        "id": "00002",
+        "posted": "2026-01-15"
+      },
+      {
+        "amountMinor": "-1234",
+        "currency": "USD",
+        "description": "Café, North Pier",
+        "id": "00003",
+        "posted": "2026-01-15"
+      },
+      {
+        "amountMinor": "-97531",
+        "currency": "USD",
+        "description": "Equipment hire",
+        "id": "00004",
+        "posted": "2026-01-31"
+      }
+    ],
+    "omitted": {}
+  },
+  "stripe-charges": {
+    "fingerprint": "03843318e8fd760133166eb46fe5a75c6f2e357fe4731a8da971074984f40cf9",
+    "summary": {
+      "profile": "stripe-charges",
+      "records": 2,
+      "validRows": 2,
+      "expected": 2,
+      "omittedValues": 16,
+      "issues": {},
+      "blocked": false,
+      "output": "json",
+      "warnings": [
+        "original-only-fields"
+      ]
+    },
+    "example": [
+      {
+        "amount": "1299",
+        "captured": "1299",
+        "createdAt": "2026-01-31T23:59:59.000Z",
+        "currency": "JPY",
+        "id": "ch_demo_jpy",
+        "live": false,
+        "refunded": "0",
+        "status": "succeeded"
+      },
+      {
+        "amount": "12.99",
+        "captured": "12.99",
+        "createdAt": "2026-01-30T13:45:10.000Z",
+        "currency": "USD",
+        "id": "ch_demo_usd",
+        "live": false,
+        "refunded": "3.00",
+        "status": "succeeded"
+      }
+    ],
+    "omitted": {
+      "item/object": 2,
+      "item/balance_transaction": 2,
+      "item/captured": 2,
+      "item/description": 2,
+      "item/metadata/order_id": 2,
+      "item/paid": 2,
+      "item/payment_intent": 2,
+      "item/refunded": 2
+    }
+  },
+  "fhir-observations": {
+    "fingerprint": "8d022876d80b56268f57b4557461df7c6347d1104f07dd6013bf60934b391709",
+    "summary": {
+      "profile": "fhir-observations",
+      "records": 2,
+      "validRows": 2,
+      "expected": 2,
+      "omittedValues": 22,
+      "issues": {},
+      "blocked": false,
+      "output": "json",
+      "warnings": [
+        "original-only-fields"
+      ]
+    },
+    "example": [
+      {
+        "code": "8867-4",
+        "codeSystem": "http://loinc.org",
+        "effective": "2025-11-02T01:30:00-04:00",
+        "effectiveUtc": "2025-11-02T05:30:00.000Z",
+        "id": "demo-hr",
+        "status": "final",
+        "subject": "Patient/example-synthetic",
+        "unit": "/min",
+        "unitSystem": "http://unitsofmeasure.org",
+        "value": "72"
+      },
+      {
+        "code": "8310-5",
+        "codeSystem": "http://loinc.org",
+        "effective": "2025-11-02T01:30:00-05:00",
+        "effectiveUtc": "2025-11-02T06:30:00.000Z",
+        "id": "demo-temp",
+        "status": "final",
+        "subject": "Patient/example-synthetic",
+        "unit": "Cel",
+        "unitSystem": "http://unitsofmeasure.org",
+        "value": "36.7"
+      }
+    ],
+    "omitted": {
+      "envelope/resourceType": 1,
+      "envelope/id": 1,
+      "envelope/type": 1,
+      "envelope/timestamp": 1,
+      "item/fullUrl": 2,
+      "item/resource/resourceType": 2,
+      "item/resource/meta/versionId": 2,
+      "item/resource/category/0/coding/0/system": 2,
+      "item/resource/category/0/coding/0/code": 2,
+      "item/resource/code/coding/0/display": 2,
+      "item/resource/issued": 2,
+      "item/resource/valueQuantity/unit": 2,
+      "item/resource/device/reference": 2
+    }
+  },
+  "vercel-deployments": {
+    "fingerprint": "6538fbef82ceae883ba80bf9d56653ea26b09a67c30246b202d6def0399ce467",
+    "summary": {
+      "profile": "vercel-deployments",
+      "records": 2,
+      "validRows": 2,
+      "expected": 2,
+      "omittedValues": 5,
+      "issues": {},
+      "blocked": false,
+      "output": "json",
+      "warnings": [
+        "original-only-fields"
+      ]
+    },
+    "example": [
+      {
+        "createdAt": "2026-01-31T23:59:59.123Z",
+        "id": "dpl_demo_next",
+        "name": "demo-store",
+        "projectId": "prj_demo_store",
+        "state": "INITIALIZING",
+        "target": null,
+        "url": null
+      },
+      {
+        "createdAt": "2026-01-30T13:45:10.000Z",
+        "id": "dpl_demo_live",
+        "name": "demo-store",
+        "projectId": "prj_demo_store",
+        "state": "READY",
+        "target": "production",
+        "url": "demo-store.example.test"
+      }
+    ],
+    "omitted": {
+      "envelope/pagination/count": 1,
+      "envelope/pagination/next": 1,
+      "envelope/pagination/prev": 1,
+      "item/meta/githubCommitRef": 2
+    }
+  },
+  "activitystreams-notes": {
+    "fingerprint": "404e2c947b911bcac96faff1a24065e1f687f53cd39b91002f4e48e02d1cd25e",
+    "summary": {
+      "profile": "activitystreams-notes",
+      "records": 2,
+      "validRows": 2,
+      "expected": 2,
+      "omittedValues": 7,
+      "issues": {},
+      "blocked": false,
+      "output": "json",
+      "warnings": [
+        "original-only-fields"
+      ]
+    },
+    "example": [
+      {
+        "activityId": "https://social.example/activities/2",
+        "actor": "https://social.example/u/ana",
+        "attachments": [
+          {
+            "type": "Image",
+            "url": "https://media.example/pier.jpg"
+          }
+        ],
+        "content": "<p>Reply with a photo</p>",
+        "id": "https://social.example/notes/9007199254740995",
+        "inReplyTo": "https://social.example/notes/9007199254740994",
+        "published": "2026-01-02T23:05:00.000Z",
+        "to": [
+          "https://social.example/u/bo"
+        ]
+      },
+      {
+        "activityId": "https://social.example/activities/1",
+        "actor": "https://social.example/u/ana",
+        "content": "<p>Meet me at the pier?</p>",
+        "id": "https://social.example/notes/9007199254740994",
+        "published": "2026-01-02T23:00:00.000Z",
+        "to": [
+          "https://social.example/u/bo"
+        ]
+      }
+    ],
+    "omitted": {
+      "envelope/@context": 1,
+      "envelope/type": 1,
+      "envelope/totalItems": 1,
+      "item/type": 2,
+      "item/object/type": 2
+    }
+  },
+  "revit-schedule": {
+    "fingerprint": "c7a786a1261418682c21679b3e58dc19a3cf28566f1dbd40328b42f4195d2b04",
+    "summary": {
+      "profile": "revit-schedule",
+      "records": 3,
+      "validRows": 3,
+      "expected": 3,
+      "omittedValues": 9,
+      "issues": {},
+      "blocked": false,
+      "output": "json",
+      "warnings": [
+        "original-only-fields"
+      ]
+    },
+    "example": [
+      {
+        "id": "A01-W-1001",
+        "lengthMetres": "3.81",
+        "level": "Level 01",
+        "type": "Partition 100 mm"
+      },
+      {
+        "id": "A01-W-1002",
+        "lengthMetres": "2.4384",
+        "level": "Level 01",
+        "type": "Partition 100 mm"
+      },
+      {
+        "id": "A01-W-1003",
+        "lengthMetres": "1.2573",
+        "level": "Level 02",
+        "type": "Partition 150 mm"
+      }
+    ],
+    "omitted": {
+      "item/Mark": 3,
+      "item/Finish": 3,
+      "item/Comments": 3
+    }
+  },
+  "crm-with-tier": {
+    "fingerprint": "d4661d021e3419a46bc2bee7ebe001344555f2faa074d8dbc77f7b5e21069e6a",
+    "summary": {
+      "profile": "crm-with-tier",
+      "records": 2,
+      "validRows": 2,
+      "expected": 2,
+      "omittedValues": 0,
+      "issues": {},
+      "blocked": false,
+      "output": "json",
+      "warnings": []
+    },
+    "example": [
+      {
+        "contact": {
+          "custom_tier": "partner",
+          "email": "noemie@example.test",
+          "firstname": "Noémie",
+          "lastname": "Rivera"
+        },
+        "id": "10001",
+        "links": {
+          "companies": {
+            "results": [
+              {
+                "id": "501",
+                "type": "contact_to_company"
+              },
+              {
+                "id": "502",
+                "type": "contact_to_company_unlabeled"
+              }
+            ]
+          }
+        },
+        "tier": "partner"
+      },
+      {
+        "contact": {
+          "custom_tier": "standard",
+          "email": "jules@example.test",
+          "firstname": "Jules",
+          "lastname": "Kim"
+        },
+        "id": "10002",
+        "links": {
+          "companies": {
+            "results": [
+              {
+                "id": "501",
+                "type": "contact_to_company"
+              }
+            ]
+          }
+        },
+        "tier": "standard"
+      }
+    ],
+    "omitted": {}
+  },
+  "warehouse-stock": {
+    "fingerprint": "0f262742c36d50562f421b5fbe0411ef8453aa165d801d86608db9bc06c74bf1",
+    "summary": {
+      "profile": "warehouse-stock",
+      "records": 3,
+      "validRows": 3,
+      "expected": 3,
+      "omittedValues": 0,
+      "issues": {},
+      "blocked": false,
+      "output": "json",
+      "warnings": []
+    },
+    "example": [
+      {
+        "id": "ST-0001",
+        "quantity": "24",
+        "sku": "000482",
+        "unit": "box",
+        "warehouse": "East"
+      },
+      {
+        "id": "ST-0002",
+        "quantity": "72",
+        "sku": "000482",
+        "unit": "each",
+        "warehouse": "West"
+      },
+      {
+        "id": "ST-0003",
+        "quantity": "10.50",
+        "sku": "000705",
+        "unit": "kg",
+        "warehouse": "East"
+      }
+    ],
+    "omitted": {}
+  }
+}

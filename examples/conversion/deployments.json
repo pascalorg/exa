@@ -1,0 +1,25 @@
+{
+  "deployments": [
+    {
+      "uid": "dpl_demo_next",
+      "name": "demo-store",
+      "projectId": "prj_demo_store",
+      "created": 1769903999123,
+      "state": "INITIALIZING",
+      "url": null,
+      "target": null,
+      "meta": { "githubCommitRef": "catalog-refresh" }
+    },
+    {
+      "uid": "dpl_demo_live",
+      "name": "demo-store",
+      "projectId": "prj_demo_store",
+      "created": 1769780710000,
+      "state": "READY",
+      "url": "demo-store.example.test",
+      "target": "production",
+      "meta": { "githubCommitRef": "main" }
+    }
+  ],
+  "pagination": { "count": 2, "next": null, "prev": 1769903999123 }
+}

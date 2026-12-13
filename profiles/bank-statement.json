@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "name": "bank-statement",
+  "items": "",
+  "fields": {
+    "id": {
+      "from": "/id",
+      "as": "id"
+    },
+    "posted": {
+      "from": "/posted",
+      "as": "date"
+    },
+    "amountMinor": {
+      "from": "/amount",
+      "as": "toMinor",
+      "currency": "/currency"
+    },
+    "currency": {
+      "from": "/currency",
+      "as": "currency"
+    },
+    "description": {
+      "from": "/description",
+      "as": "text",
+      "optional": true
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "Contact ID",
+  "required": ["Full name", "Email"],
+  "references": ["Reports to"],
+  "aliases": { "E-mail": "Email" }
+}

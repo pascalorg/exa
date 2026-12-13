@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "name": "vercel-deployments",
+  "items": "/deployments",
+  "fields": {
+    "id": {
+      "from": "/uid",
+      "as": "id"
+    },
+    "name": {
+      "from": "/name",
+      "as": "text"
+    },
+    "projectId": {
+      "from": "/projectId",
+      "as": "text"
+    },
+    "state": {
+      "from": "/state",
+      "as": "text"
+    },
+    "url": {
+      "from": "/url",
+      "as": "text",
+      "optional": true
+    },
+    "target": {
+      "from": "/target",
+      "as": "text",
+      "optional": true
+    },
+    "createdAt": {
+      "from": "/created",
+      "as": "epochMillis"
+    }
+  }
+}

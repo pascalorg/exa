@@ -1,0 +1,5 @@
+id,posted,amount,currency,description
+00001,2026-01-01,1000.00,USD,Opening transfer
+00002,2026-01-15,-12.34,USD,"Café, North Pier"
+00003,2026-01-15,-12.34,USD,"Café, North Pier"
+00004,2026-01-31,-975.31,USD,Equipment hire

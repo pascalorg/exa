@@ -1,0 +1,4 @@
+Contact ID,Full name,Email,Reports to,Note
+C1,Ana Ruiz,ana@example.test,,"Call Monday, after 10"
+C2,Ana Ruiz,ana+2@example.test,C1,New account
+C3,Zoë & Søn,zoe@example.test,C1,"Prefers email"

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "name": "fhir-observations",
+  "items": "/entry",
+  "fields": {
+    "id": {
+      "from": "/resource/id",
+      "as": "id"
+    },
+    "status": {
+      "from": "/resource/status",
+      "as": "text"
+    },
+    "subject": {
+      "from": "/resource/subject/reference",
+      "as": "text"
+    },
+    "codeSystem": {
+      "from": "/resource/code/coding/0/system",
+      "as": "text"
+    },
+    "code": {
+      "from": "/resource/code/coding/0/code",
+      "as": "text"
+    },
+    "effective": {
+      "from": "/resource/effectiveDateTime",
+      "as": "text"
+    },
+    "effectiveUtc": {
+      "from": "/resource/effectiveDateTime",
+      "as": "utc"
+    },
+    "value": {
+      "from": "/resource/valueQuantity/value",
+      "as": "decimal"
+    },
+    "unit": {
+      "from": "/resource/valueQuantity/code",
+      "as": "text"
+    },
+    "unitSystem": {
+      "from": "/resource/valueQuantity/system",
+      "as": "text"
+    }
+  }
+}

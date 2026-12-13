@@ -1,0 +1,30 @@
+name: Skill or conversion proposal
+description: Show a decision an agent should make or a field a mapping should preserve.
+title: "[Proposal] "
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: What needs to change?
+      options:
+        - Agent skill
+        - Conversion profile
+        - Connector
+        - Verification check
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Invented example and desired result
+      description: Name the skill, app or format version. Use only invented inputs and public references.
+      placeholder: "Two deals share a name but have different IDs. Each attachment should stay with its original deal."
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: How can a reviewer check the result?
+      description: Describe a successful case and a case where the agent should stop or report missing data.
+    validations:
+      required: true

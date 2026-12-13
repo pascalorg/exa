@@ -1,0 +1,146 @@
+Brand marks in the EXA example directory
+
+The marks identify examples of products and companies in each category.
+They belong to their respective owners. Inclusion does not imply an
+integration, affiliation or endorsement.
+
+Monochrome SVG paths from Simple Icons (11.15.0 and 16.41.0) and Gil
+Barbara's SVG Logos (via @iconify-json/logos 1.2.21). Only the path data is
+included in the sprite. The surrounding page supplies the display colour.
+See https://simpleicons.org/ and https://github.com/gilbarbara/logos.
+
+Salesforce
+https://github.com/gilbarbara/logos/blob/main/logos/salesforce.svg
+
+HubSpot
+https://github.com/gilbarbara/logos/blob/main/logos/hubspot.svg
+
+Dynamics 365
+https://github.com/simple-icons/simple-icons/blob/11.15.0/icons/dynamics365.svg
+
+Zoho
+https://github.com/gilbarbara/logos/blob/main/logos/zoho.svg
+
+SAP
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/sap.svg
+
+Oracle
+https://github.com/gilbarbara/logos/blob/main/logos/oracle.svg
+
+IBM
+https://github.com/gilbarbara/logos/blob/main/logos/ibm.svg
+
+Sage
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/sage.svg
+
+Amazon AWS
+https://github.com/simple-icons/simple-icons/blob/11.15.0/icons/amazonaws.svg
+
+Microsoft Azure
+https://github.com/simple-icons/simple-icons/blob/11.15.0/icons/microsoftazure.svg
+
+Google Cloud
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/googlecloud.svg
+
+Vercel
+https://github.com/gilbarbara/logos/blob/main/logos/vercel.svg
+
+Stripe
+https://github.com/gilbarbara/logos/blob/main/logos/stripe.svg
+
+PayPal
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/paypal.svg
+
+Square
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/square.svg
+
+Adyen
+https://github.com/gilbarbara/logos/blob/main/logos/adyen.svg
+
+Bank of America
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/bankofamerica.svg
+
+Wells Fargo
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/wellsfargo.svg
+
+Chase
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/chase.svg
+
+HSBC
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/hsbc.svg
+
+American Express
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/americanexpress.svg
+
+Autodesk
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/autodesk.svg
+
+SketchUp
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/sketchup.svg
+
+Dassault Systèmes
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/dassaultsystemes.svg
+
+Archicad
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/archicad.svg
+
+Siemens
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/siemens.svg
+
+Apple
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/apple.svg
+
+Google Fit
+https://github.com/simple-icons/simple-icons/blob/11.15.0/icons/googlefit.svg
+
+Fitbit
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/fitbit.svg
+
+Garmin
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/garmin.svg
+
+Samsung
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/samsung.svg
+
+Facebook
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/facebook.svg
+
+Instagram
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/instagram.svg
+
+LinkedIn
+https://github.com/simple-icons/simple-icons/blob/11.15.0/icons/linkedin.svg
+
+X
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/x.svg
+
+TikTok
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/tiktok.svg
+
+Agent setup
+
+Prime Intellect mark from https://www.primeintellect.ai/backgrounds/refactor/logo.svg
+Other agent and framework icons from https://github.com/lobehub/lobe-icons
+(@lobehub/icons-static-svg 1.107.0, SVG marks).
+
+MIT License
+
+Copyright (c) 2023 LobeHub
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

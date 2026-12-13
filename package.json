@@ -1,0 +1,89 @@
+{
+  "name": "@pascal-app/exa-tools",
+  "version": "0.4.0",
+  "description": "Export Anything — portable data archives and reviewable imports",
+  "homepage": "https://exa.pascal.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pascalorg/exa.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pascalorg/exa/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "keywords": [
+    "data-portability",
+    "agent-skills",
+    "export",
+    "migration",
+    "mcp"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "exa": "dist/cli.js",
+    "exa-tools": "dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./mcp": {
+      "types": "./dist/mcp.d.ts",
+      "import": "./dist/mcp.js"
+    }
+  },
+  "files": [
+    "dist/*.js",
+    "dist/*.d.ts",
+    "dist/parser.cjs",
+    "docs",
+    "examples",
+    "skills",
+    "LICENSE",
+    "THIRD_PARTY.md",
+    "!dist/worker.*",
+    "!dist/*.tgz",
+    "profiles"
+  ],
+  "scripts": {
+    "build": "tsc && esbuild src/worker.ts --bundle --platform=node --main-fields=module,main --target=node24 --format=cjs --outfile=dist/parser.cjs && chmod +x dist/cli.js",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "test:browser": "node --test --test-concurrency=1 test/browser.mjs test/connect.browser.mjs",
+    "exa": "node dist/cli.js",
+    "demo": "node dist/cli.js export examples/contacts.csv contacts.exa.json --source northwind.contacts --recipe examples/contacts.recipe.json --expect 3 && node dist/cli.js preview contacts.exa.json contacts.jsonl --map examples/crm.map.json",
+    "connect": "node examples/connect.mjs",
+    "demo:convert": "node dist/cli.js convert examples/conversion/revit-schedule.csv elements.jsonl --profile revit-schedule --details --expect 3",
+    "test:package": "node test/package.mjs",
+    "site": "npm run site:build && node website/serve.mjs",
+    "site:build": "npm run build && node website/build.mjs",
+    "site:samples": "npm run build && node website/samples.mjs --refresh",
+    "test:site": "node website/test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "jsonc-parser": "3.3.1",
+    "oauth4webapi": "3.8.9",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@fontsource-variable/geist": "5.3.1",
+    "@fontsource-variable/geist-mono": "5.3.1",
+    "@types/node": "24.19.5",
+    "csv-parse": "7.0.3",
+    "esbuild": "0.28.2",
+    "marked": "18.4.1",
+    "parse5": "8.1.1",
+    "playwright": "1.66.0",
+    "prettier": "3.10.2",
+    "typescript": "5.9.3"
+  }
+}

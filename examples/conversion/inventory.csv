@@ -1,0 +1,4 @@
+StockID,ItemCode,Warehouse,QtyOnHand,Unit
+ST-0001,000482,East,24,box
+ST-0002,000482,West,72,each
+ST-0003,000705,East,10.50,kg

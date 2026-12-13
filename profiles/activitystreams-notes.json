@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "name": "activitystreams-notes",
+  "items": "/orderedItems",
+  "fields": {
+    "id": {
+      "from": "/object/id",
+      "as": "id"
+    },
+    "actor": {
+      "from": "/actor",
+      "as": "text"
+    },
+    "activityId": {
+      "from": "/id",
+      "as": "text"
+    },
+    "published": {
+      "from": "/object/published",
+      "as": "utc"
+    },
+    "content": {
+      "from": "/object/content",
+      "as": "text"
+    },
+    "inReplyTo": {
+      "from": "/object/inReplyTo",
+      "as": "text",
+      "optional": true
+    },
+    "to": {
+      "from": "/object/to",
+      "as": "json",
+      "optional": true
+    },
+    "cc": {
+      "from": "/object/cc",
+      "as": "json",
+      "optional": true
+    },
+    "attachments": {
+      "from": "/object/attachment",
+      "as": "json",
+      "optional": true
+    }
+  }
+}

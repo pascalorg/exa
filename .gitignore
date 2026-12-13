@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.exa/
+*.exa.json
+*.jsonl
+*.tmp
+.DS_Store
+.env*
+contacts.sqlite*
+.vercel/
+.npmrc
+*.tgz
+# Local project brief
+/EXA.md

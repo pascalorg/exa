@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "warehouse-stock",
+  "items": "",
+  "fields": {
+    "id": { "from": "/StockID", "as": "id" },
+    "sku": { "from": "/ItemCode", "as": "text" },
+    "warehouse": { "from": "/Warehouse", "as": "text" },
+    "quantity": { "from": "/QtyOnHand", "as": "decimal" },
+    "unit": { "from": "/Unit", "as": "text" }
+  }
+}
