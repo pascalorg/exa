@@ -394,8 +394,19 @@ try {
       readFileSync("website/dist/" + (await link.getAttribute("href"))),
     );
   }
-  for (const width of [320, 375, 430, 650, 801, 940, 1024, 1280, 1536, 1920]) {
+  const github = page.locator("header").getByRole("link", { name: "GitHub" });
+  assert.equal(
+    await github.getAttribute("href"),
+    "https://github.com/pascalorg/exa",
+  );
+  for (const width of [320, 375, 430, 650, 801, 940, 961, 1024, 1280, 1536, 1920]) {
     await page.setViewportSize({ width, height: 850 });
+    assert.ok(await github.isVisible(), "GitHub link at " + width);
+    assert.equal(await github.locator("span").isVisible(), width > 580);
+    assert.ok(
+      await github.locator("use").evaluate((mark) => mark.getBBox().width > 0),
+      "GitHub mark at " + width,
+    );
     assert.ok(
       await entries.evaluateAll((buttons) =>
         buttons.every(

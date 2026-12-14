@@ -68,7 +68,9 @@ export function layout(title, content, pkg, homepage = false) {
   <nav aria-label="Main navigation" id="main-nav">
     <a href="${link}#examples">Examples</a><a href="${link}#skills">Agent skills</a><a href="knowledge.html">Knowledge base</a><a href="docs.html">Docs ${icon("arrow", 14)}</a>
   </nav>
-  <div class="tools"><button id="theme" aria-label="Switch color theme">${icon("moon", 21)}${icon("sun", 21)}</button><a href="${link}#start" class="button small">Get started ${icon("right", 17)}</a>
+  <div class="tools"><button id="theme" aria-label="Switch color theme">${icon("moon", 21)}${icon("sun", 21)}</button>
+   <a class="button small github" href="https://github.com/pascalorg/exa" aria-label="GitHub" title="EXA on GitHub"><svg aria-hidden="true" width="19" height="19" fill="currentColor"><use href="assets/brands.svg#github"></use></svg><span>GitHub</span></a>
+   <a href="${link}#start" class="button small">Get started ${icon("right", 17)}</a>
   <button class="menu" aria-expanded="false" aria-controls="main-nav" aria-label="Menu">${icon("menu", 22)}${icon("close", 22)}</button></div>
  </div></header>
  <main id="main">${content}</main>

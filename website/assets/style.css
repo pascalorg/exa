@@ -162,7 +162,6 @@ footer .bar {
 }
 nav {
   gap: clamp(24px, 2.7vw, 50px);
-  margin-left: 72px;
   color: var(--muted);
 }
 nav a,
@@ -179,7 +178,7 @@ footer a:not(.brand):hover {
   color: var(--hint);
 }
 .tools {
-  gap: 18px;
+  gap: 12px;
 }
 .tools button {
   width: 44px;
@@ -237,6 +236,14 @@ footer a:not(.brand):hover {
 .button.secondary:hover,
 .button.small:hover {
   background: color-mix(in srgb, var(--ink) 10%, transparent);
+}
+.button.github {
+  background: var(--ink);
+  color: var(--page);
+  gap: 7px;
+}
+.button.github:hover {
+  background: color-mix(in srgb, var(--ink) 86%, var(--page));
 }
 .button:active,
 button:active {
@@ -942,7 +949,7 @@ article pre {
     gap: 44px;
   }
   nav {
-    margin: 0;
+    gap: 20px;
   }
   .tabs {
     gap: 16px;
@@ -999,8 +1006,6 @@ article pre {
     gap: 12px;
     margin-bottom: 20px;
   }
-}
-@media (max-width: 800px) {
   header .bar {
     height: 66px;
   }
@@ -1031,7 +1036,8 @@ article pre {
     justify-content: space-between;
     font-size: 16px;
   }
-
+}
+@media (max-width: 800px) {
   :root {
     --gutter: clamp(20px, 6vw, 48px);
   }
@@ -1191,6 +1197,14 @@ article pre {
     padding-inline: 10px;
     height: 36px;
   }
+  .tools .button.github {
+    width: 36px;
+    padding: 0;
+    margin-right: 8px;
+  }
+  .tools .github span {
+    display: none;
+  }
   .tools .menu {
     margin-right: -10px;
   }
@@ -1287,8 +1301,13 @@ article pre {
     gap: 6px;
   }
 }
+@media (max-width: 350px) {
+  header .brand span {
+    display: none;
+  }
+}
 @media (max-width: 390px) {
-  .tools .button.small svg,
+  .tools .i-right,
   .actions .i-down {
     display: none;
   }

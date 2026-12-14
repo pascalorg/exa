@@ -9,6 +9,9 @@ Barbara's SVG Logos (via @iconify-json/logos 1.2.21). Only the path data is
 included in the sprite. The surrounding page supplies the display colour.
 See https://simpleicons.org/ and https://github.com/gilbarbara/logos.
 
+GitHub
+https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/github.svg
+
 Salesforce
 https://github.com/gilbarbara/logos/blob/main/logos/salesforce.svg
 
